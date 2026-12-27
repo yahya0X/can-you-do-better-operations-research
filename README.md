@@ -1,6 +1,6 @@
 # Peux-tu faire mieux ?
 
-Un jeu pour apprendre la recherche opérationnelle, pour les débutants. Chaque leçon commence par un problème à résoudre à la main : remplir un sac, trouver un chemin, relier des maisons. Une barre compare ton résultat au meilleur possible. Ensuite, tu apprends la méthode qui trouve ce meilleur résultat à chaque fois.
+Un jeu pour apprendre la recherche opérationnelle, pour les débutants. Beaucoup de leçons commencent par un problème à résoudre à la main : remplir un sac, trouver un chemin, relier des maisons. Une barre compare ton résultat au meilleur possible. Ensuite, tu apprends la méthode qui trouve ce meilleur résultat à chaque fois.
 
 C'est un seul fichier HTML. Il marche sans internet, et il n'y a rien à installer.
 
@@ -12,7 +12,7 @@ Télécharge `index.html` et ouvre-le dans ton navigateur. C'est mieux sur un or
 
 ## Comment marche une leçon
 
-1. **À la main :** tu essaies d'abord seul, et tu vois si tu peux faire mieux.
+1. **À la main** (dans beaucoup de leçons) **:** tu essaies d'abord seul, et tu vois si tu peux faire mieux.
 2. **L'idée :** une explication courte avec des mots simples, et un dessin qui avance étape par étape.
 3. **À toi :** tu écris les contraintes, tu remplis les tableaux, tu prends les décisions de l'algorithme.
 4. **Examen :** la définition à retenir et des questions d'examen.
