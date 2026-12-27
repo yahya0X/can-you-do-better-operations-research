@@ -1,54 +1,56 @@
-# Peux-tu faire mieux ?
+# Can You Do Better?
 
-Un jeu pour apprendre la recherche opérationnelle, pour les débutants. Beaucoup de leçons commencent par un problème à résoudre à la main : remplir un sac, trouver un chemin, relier des maisons. Une barre compare ton résultat au meilleur possible. Ensuite, tu apprends la méthode qui trouve ce meilleur résultat à chaque fois.
+A game to learn operations research (recherche opérationnelle), for beginners. Many lessons start with a problem to solve by hand: fill a bag, find a path, connect houses. A bar compares your result with the best possible one. Then you learn the method that finds this best result every time.
 
-C'est un seul fichier HTML. Il marche sans internet, et il n'y a rien à installer.
+**The game is in French**, with the words of the course. Its French title is "Peux-tu faire mieux ?".
 
-![Leçon Dijkstra : le graphe et le tableau se remplissent ensemble, étape par étape](screenshots/dijkstra.png)
+It is one HTML file. It works offline, with nothing to install.
 
-## Jouer
+![Dijkstra lesson: the graph and the table fill in together, step by step](screenshots/dijkstra.png)
 
-Télécharge `index.html` et ouvre-le dans ton navigateur. C'est mieux sur un ordinateur.
+## Play
 
-## Comment marche une leçon
+Download `index.html` and open it in your browser. It is best on a computer.
 
-1. **À la main** (dans beaucoup de leçons) **:** tu essaies d'abord seul, et tu vois si tu peux faire mieux.
-2. **L'idée :** une explication courte avec des mots simples, et un dessin qui avance étape par étape.
-3. **À toi :** tu écris les contraintes, tu remplis les tableaux, tu prends les décisions de l'algorithme.
-4. **Examen :** la définition à retenir et des questions d'examen.
+## How a lesson works
 
-Chaque exercice a un indice et une solution. Dijkstra, Ford, Kruskal, Branch and Bound et d'autres ont aussi des exercices nouveaux à chaque fois.
+1. **Try by hand** (in many lessons): you try alone first, and you see if you can do better.
+2. **The idea:** a short explanation in simple words, and a picture that moves step by step.
+3. **Your turn:** you write the constraints, fill in the tables, and take the decisions of the algorithm.
+4. **Exam:** the definition to learn, and exam questions.
 
-## Captures d'écran
+Every exercise has a hint and a solution. Dijkstra, Ford, Kruskal, Branch and Bound and others also have new exercises each time.
 
-**Les leçons suivent les fichiers du cours, avec les numéros de page :**
+## Screenshots
 
-![Page d'accueil : un réseau à traverser, puis les leçons par chapitre](screenshots/courses.png)
+**The lessons follow the course files, with the page numbers:**
 
-**Branch and Bound :** le dessin et l'arbre avancent ensemble.
+![Start page: a network to cross, then the lessons by chapter](screenshots/courses.png)
 
-![L'arbre de branchement avec le candidat en jaune et les branches arrêtées en gris](screenshots/branch-and-bound.png)
+**Branch and Bound:** the drawing and the tree move together.
 
-## Chapitres
+![The branching tree, with the candidate in yellow and the stopped branches in grey](screenshots/branch-and-bound.png)
 
-| Chapitre | Leçons |
+## Chapters
+
+| Chapter | Lessons |
 |---|---|
-| Chap 3, partie 1 | Le sac à dos, des mots aux contraintes, 2 règles sur 3, le coût fixe |
-| Chap 3, partie 2 | Relaxation linéaire, Branch and Bound |
-| Chap 3, partie 3 | Couverture, localisation, ordonnancement, routage |
-| Série 2 | Les antennes, le chemin le plus rapide, la banque |
-| Chap 4, partie 1 | Vocabulaire des graphes, chemins, chaîne eulérienne, arbres |
-| Chap 4, partie 2 | Dijkstra, Bellman, Ford, Floyd, et comment choisir |
-| Chap 4, partie 3 | Kruskal, le voyageur de commerce |
+| Chap 3, part 1 | The knapsack, from words to constraints, 2 rules out of 3, the fixed cost |
+| Chap 3, part 2 | Linear relaxation, Branch and Bound |
+| Chap 3, part 3 | Covering, facility location, scheduling, routing |
+| Série 2 | The antennas, the fastest path, the bank |
+| Chap 4, part 1 | The words of graphs, paths, Euler, trees |
+| Chap 4, part 2 | Dijkstra, Bellman, Ford, Floyd, and how to choose |
+| Chap 4, part 3 | Kruskal, the travelling salesman |
 | Série 3 | Dijkstra, Bellman-Ford, Floyd |
-| Examens | Examen RT et examen GL 2025, question par question |
+| Exams | The RT and GL exams of 2025, question by question |
 
-Il y a aussi un entraînement avec de nouveaux nombres, et un examen blanc différent à chaque fois.
+There is also a training lesson with new numbers, and a mock exam that is different each time.
 
-## Bon à savoir
+## Good to know
 
-- Les numéros de page renvoient aux fichiers PDF du cours. Ces fichiers ne sont pas dans ce dépôt.
-- Quand une diapo ou une correction contient une erreur, un encadré jaune l'explique.
-- Les deux examens n'avaient pas de correction officielle. Les réponses ont été calculées, puis vérifiées par un programme.
-- Le transport, le mélange et la coloration de graphe ne sont pas dans les PDF du cours. Le jeu le dit, et donne une petite aide.
-- Ta progression est enregistrée seulement dans ton navigateur.
+- The page numbers in the game point to the PDF files of the course. Those files are not in this repo.
+- When a slide or a correction has a mistake, a yellow box explains it.
+- The two exams had no official correction. The answers were calculated, then checked by a program.
+- Transport, mixing and graph colouring are not in the course PDFs. The game says so, and gives a short help.
+- Your progress is saved in your browser only.
